@@ -7,9 +7,9 @@ First, we load the pixels of said image, then we go through each pixel and set i
 
 The `loc` variable refers to the location of the pixel in a one-dimensional array. The equation `int loc = x + y * previousFrameDrawingImage.width;` is the same as the one used to calculate the `offset` in the `processDepth()` method. It goes from a two-dimensional space with x and y coordinates to a one-dimensional space. The reason for this is because the pixels of the image are contained in a one-dimensional array, so to access them we need the equivalent of the pixel location in a one-dimensional array. Lastly, we update the image's pixels.
 
-On the other hand, if the key pressed corresponds to the Right arrow in the keyboard, then we save the current image in the canvas to the user's device where the Processing sketch folder is located at. This drawing is saved as a PNG file, with the name of the file being 'drawing' followed by the `frameCount` value. For more information on the saveFrame method follow this [link](https://processing.org/reference/saveFrame_.html).
+On the other hand, if the key pressed corresponds to the Right arrow in the keyboard, then we save the current image in the canvas to the user's device where the Processing sketch folder is located at. This drawing is saved as a PNG file, with the name of the file being 'drawing' followed by the `frameCount` value. For more information on the `saveFrame()` method follow this [link](https://processing.org/reference/saveFrame_.html).
 
-```
+```java
 void keyPressed() {
   // if the user presses the 'UP' key on the keyboard, then replace every pixel of the canvas with the background color
   if (keyCode == UP) {
