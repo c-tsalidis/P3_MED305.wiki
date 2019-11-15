@@ -15,7 +15,6 @@ void getCurrentDrawingImage() {
       int loc = x + y * currentCanvas.width;
       if (color(currentCanvas.pixels[loc]) != silhouetteColor && color(currentCanvas.pixels[loc]) != currentDrawingColor) previousFrameDrawingImage.pixels[loc] = currentCanvas.pixels[loc];
       else if (color(currentCanvas.pixels[loc]) == currentDrawingColor) previousFrameDrawingImage.pixels[loc] = currentDrawingColor;
-      // else if (color(currentCanvas.pixels[loc]) == silhouetteColor) previousFrameDrawingImage.pixels[loc] = backgroundColor;
     }
   }
   previousFrameDrawingImage.updatePixels(); // update the previous image pixels
