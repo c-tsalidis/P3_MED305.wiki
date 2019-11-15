@@ -1,7 +1,9 @@
 This method is in charge of calculating the center of mass of the silhouette.
 `xCenterOfMassCoordinates` and `yCenterOfMassCoordinates` contain all of the x and y coordinates of the entire silhouette.
+
 As can be seen in the code below, inside the for loop, sum all of the x and y coordinates.
 Then, we calculate the average of the x coordinates with this equation: `centerOfMass_x = xCounter / counter;`, and the same for the y coordinates: `centerOfMass_y = yCounter / counter - 50;`. The '-50' when calculating the average of y is for decreasing the center of mass in the y axis by 50.
+
 In the end, we clear out the lists of the 'xCenterOfMassCoordinates' and 'yCenterOfMassCoordinates`, to be replaced with the new silhouette of the next frame.
 
 ```java
