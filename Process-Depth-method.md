@@ -6,31 +6,21 @@ Therefore it connects a depth value to every pixel of the image that we want to 
 
 Aftwerwards, if the depth is in between the silhouette thresholds, then we display that pixel with the `drawSilhouette(x, y, d);` method, and we pass it corresponding x and y coordinates, as well as the depth number.
 
-`void processDepth() {
-
+```
+void processDepth() {
   int [] depth = kinect.getRawDepth(); // get the depth values ranging from 0-4500 from the kinect
-
   int skip = 1;
-
   for (int x = 0; x < kinect.depthWidth; x += skip) {
-
     for (int y = 0; y < kinect.depthHeight; y += skip) {
-
       int offset = x + y * kinect.depthWidth;
-
       int d = depth[offset]; // get the depth value corresponding to the current pixel
-
       if (d > minSilhouetteThreshold && d < maxSilhouetteThreshold) {
-
         drawSilhouette(x, y, d);
-
       }
-
     }
-
   }
-
-}`
+}
+```
 
 ![](https://i.imgur.com/PKLXXxw.png)
 
